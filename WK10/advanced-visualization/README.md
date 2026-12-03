@@ -14,11 +14,23 @@ Advanced data visualization of network traffic, security screening, and financia
 
 ## Visualizations
 
-| Visualization     | Focus                                              |
-| ----------------- | -------------------------------------------------- |
-| Bubble Chart      | Flow duration, packet count, and transmitted bytes |
-| Funnel Chart      | Progressive network security screening             |
-| Candlestick Chart | CrowdStrike historical OHLC stock prices           |
+### Bubble Chart — Network Traffic Relationships
+
+Average flow duration, packet count, and scaled transmitted byte volume across 15 traffic classifications.
+
+![Bubble Chart](images/bubble_chart.png)
+
+### Funnel Chart — Network Security Screening
+
+Progressive network traffic filtering based on classification, duration, packet count, and transmitted data volume.
+
+![Funnel Chart](images/funnel_chart.png)
+
+### Candlestick Chart — CrowdStrike Stock Performance
+
+Historical open, high, low, and close (OHLC) stock prices surrounding the July 19, 2024 global IT outage.
+
+![Candlestick Chart](images/candlestick_chart.png)
 
 ## Key Findings
 
